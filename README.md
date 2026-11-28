@@ -55,13 +55,13 @@ A full-stack demo e-commerce site for a fictional premium clothing brand, built 
 
 ## Documentation
 
-[!Project_Documentation](documentation/home.png)
-[!Project_Documentation](documentation/product.png)
-[!Project_Documentation](documentation/order.png)
-[!Project_Documentation](documentation/users.png)
-[!Project_Documentation](documentation/admin_dashboard.png)
-[!Project_Documentation](documentation/add_.png)
-[!Project_Documentation](documentation/add_variant.png)
-[!Project_Documentation](documentation/delete.png)
-[!Project_Documentation](documentation/table.png)
-[!Project_Documentation](documentation/update.png)
+![Project_Documentation](documentation/home.png)
+![Project_Documentation](documentation/product.png)
+![Project_Documentation](documentation/order.png)
+![Project_Documentation](documentation/users.png)
+![Project_Documentation](documentation/admin_dashboard.png)
+![Project_Documentation](documentation/add_.png)
+![Project_Documentation](documentation/add_variant.png)
+![Project_Documentation](documentation/delete.png)
+![Project_Documentation](documentation/table.png)
+![Project_Documentation](documentation/update.png)
