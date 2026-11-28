@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BFCxK — Beyond Formal Concepts x Kinetic
 
-## Getting Started
+A full-stack demo e-commerce site for a fictional premium clothing brand, built as a portfolio project. It features a Next.js storefront, a FastAPI backend, PostgreSQL storage, cookie-based JWT authentication, and an admin area protected by role-based access control.
 
-First, run the development server:
+> **🚧 Work in progress.** This project is under active development and is not ready for public use or testing. BFCxK is a demo brand: no real products are sold and no real payments are processed.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Storefront**
+- Product browsing with a variant system (size, color, etc.)
+- Account registration and login
+- Address management [in progress]
+- Order creation flow [in progress]
 
-## Learn More
+**Admin**
+- Role-based access control (RBAC) on admin routes
+- Product management with soft delete (products are hidden, not erased)
 
-To learn more about Next.js, take a look at the following resources:
+**Backend and security**
+- JWT authentication stored in httpOnly cookies, using a custom `Oauth2PasswordCookieBearer`
+- Password hashing with bcrypt
+- Separate Pydantic input and output schemas
+- 7 relational tables managed through SQLAlchemy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+| Layer | Technology |
+| --- | --- |
+| Frontend | Next.js 15 (App Router), React |
+| Backend | FastAPI, SQLAlchemy, Pydantic |
+| Database | PostgreSQL |
+| Auth | JWT in httpOnly cookies |
+| Deployment | Railway (Docker for the backend) |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Status
+
+- [x] Authentication and role-based access control
+- [x] Product and variant management
+- [x] Address management and order creation
+- [ ] Remaining features and polish (in progress)
+- [ ] Setup guide and screenshots
+
+
+
+## AI Assistance
+
+- **Me:** project concept, architecture, feature design, implementation, and testing
+- **Claude (Anthropic):** debugging help, explanations of errors, code review suggestions
+
+
+## Documentation
+
+[!Project_Documentation](documentation/home.png)
+[!Project_Documentation](documentation/product.png)
+[!Project_Documentation](documentation/order.png)
+[!Project_Documentation](documentation/users.png)
+[!Project_Documentation](documentation/admin_dashboard.png)
+[!Project_Documentation](documentation/add_.png)
+[!Project_Documentation](documentation/add_variant.png)
+[!Project_Documentation](documentation/delete.png)
+[!Project_Documentation](documentation/table.png)
+[!Project_Documentation](documentation/update.png)
