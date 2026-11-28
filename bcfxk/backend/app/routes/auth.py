@@ -74,7 +74,7 @@ def register(user_data: UserCreate,db:Session = Depends(get_db)):
 def read_current_user(current_user: User = Depends(get_current_user)):
   return {"name": current_user.name, "email": current_user.email  }
 
-# 3. FIX: Removed the stray "router" text that was breaking syntax here
+
 @router.post("/auth/login")
 def login(response: Response, form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(get_db)):
   find_user = db.query(User).filter(User.email == form_data.username).first()
@@ -84,7 +84,6 @@ def login(response: Response, form_data: OAuth2PasswordRequestForm = Depends(), 
   
   token = create_access_token({"sub": find_user.email})
 
-  # 4. FIX: Cleanly building and returning a valid JSONResponse to handle body overrides without server drops
   payload = {
       "detail": "Login Successfully", 
       "token_type": "bearer",
@@ -99,7 +98,7 @@ def login(response: Response, form_data: OAuth2PasswordRequestForm = Depends(), 
     httponly=True,
     max_age=86400,
     samesite="lax", 
-    secure=False # Kept False for your http://localhost testing pipeline
+    secure=False
   )
   
   return res

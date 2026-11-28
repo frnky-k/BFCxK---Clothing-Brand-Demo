@@ -26,7 +26,7 @@ class Oauth2PasswordCookieBearer(OAuth2):
 
     return token
 
-# oauth2_scheme = OAuth2PasswordBearer(tokenUrl="auth/login")
+
 
 oauth2_scheme = Oauth2PasswordCookieBearer(tokenUrl="auth/login")
 
